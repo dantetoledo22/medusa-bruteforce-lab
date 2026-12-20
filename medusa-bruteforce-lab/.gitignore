@@ -1,0 +1,6 @@
+# Saídas geradas durante os testes
+enum4_output.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
